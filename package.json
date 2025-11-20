@@ -1,0 +1,40 @@
+{
+  "name": "ngidih-tulung-id-website",
+  "version": "1.0.0",
+  "description": "Website profesional untuk bisnis NGIDIH TULUNG ID dengan tema biru muda-biru tua yang menarik dan modern",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "npx live-server",
+    "build": "echo 'Website sudah siap digunakan!'"
+  },
+  "keywords": [
+    "website",
+    "business",
+    "professional",
+    "responsive",
+    "blue-theme",
+    "indonesia",
+    "ngidih-tulung-id"
+  ],
+  "author": "NGIDIH TULUNG ID Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ngidihtulungid/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ngidihtulungid/website/issues"
+  },
+  "homepage": "https://ngidihtulungid.com",
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
